@@ -71,6 +71,15 @@ _CI/CD — это одна из DevOps-практик. Она также отн�
 
 CI/CD-конвейеры предназначены для организаций, которым необходимо часто вносить изменения в приложения с надежным процессом поставки. Помимо стандартизации сборки, разработки тестов и автоматизации развертываний мы получаем целостный производственный процесс по развертыванию изменений кода. Внедрение CI/CD позволяет разработчикам сосредоточиться на улучшении приложений и не тратить силы на его развертывание.
 
+**ИСТОЧНИКИ**
+1. [Лекции по дисциплине "Интернет-технологии"](https://edu.stankin.ru/pluginfile.php/252492/mod_resource/content/1/%D0%92%D1%81%D0%B5%20%D0%BB%D0%B5%D0%BA%D1%86%D0%B8%D0%B8.pdf)
+2. [Web Ontology Language](https://en.wikipedia.org/wiki/Web_Ontology_Language)
+3. Bechhofer, S. (2009). OWL: Web Ontology Language. In: LIU, L., ÖZSU, M.T. (eds) Encyclopedia of Database Systems. Springer, Boston, MA. https://doi.org/10.1007/978-0-387-39940-9_1073
+4. [Элементы семантической паутины.Хабр](https://habr.com/ru/post/79210/)
+5. [Непрерывная интеграция](https://www.infoworld.com/article/3295900/what-is-continuous-integration-ci-faster-better-software-development.html) 
+6. [Автоматическое тестирование ПО](https://www.atlassian.com/ru/continuous-delivery/software-testing/automated-testing)
+7. [Автоматизация тестирования](https://www.performance-lab.ru/avtomatizacija-testirovanija)
+
 
 
 
